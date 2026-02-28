@@ -2,6 +2,10 @@
  *   Contains global that has game state vars and some maps
  */
 
+export const config = {
+    SHOW_ATTACK_SQUARES: true,
+};
+
 export let global = {
     activeColor: null,
     castling : {

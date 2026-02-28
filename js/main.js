@@ -14,7 +14,7 @@ const canvas = document.getElementById('boardCanvas');
 const ctx = canvas.getContext('2d');
 
 /* Objects */
-let board = new Board();
+let board = new Board('Board');
 let fen = new FEN('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1');
 
 function Init() {
